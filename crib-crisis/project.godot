@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Crib Crisis"
+run/main_scene="uid://bxfswrnucsklp"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://b304e6ncsleu0"
 
 [display]
 
