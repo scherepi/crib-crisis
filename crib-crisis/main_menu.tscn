@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://chqnbn5thq0u4"]
+
+[node name="main menu" type="Control" unique_id=1274461713]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2014356020]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -59.5
+offset_right = 160.0
+offset_bottom = 59.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1173667781]
+layout_mode = 2
+text = "We are going to launch your fucking baby
+(there is nothing you can do)"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1272512317]
+layout_mode = 2
+text = "start"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=535890511]
+layout_mode = 2
+text = "quit"
